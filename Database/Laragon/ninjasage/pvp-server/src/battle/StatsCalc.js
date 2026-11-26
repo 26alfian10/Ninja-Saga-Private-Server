@@ -6,17 +6,26 @@ const SkillData = require('../SkillData');
  * Server-side stat calculator.
  * Mirrors the formulas in the client's StatManager.as / EffectsManager.as.
  *
- * HP        = 60 + level * 40  + point_earth     * 30
- * CP        = 60 + level * 40  + point_water      * 30
- * agility   = 9  + level       + point_wind
- * critical% = 5  + point_lightning * 0.4
- * dodge%    = 5  + point_wind  * 0.4
+ * Standard ruleset (1 element = 1 role, 1 point per level):
  *
- * ATK / DEF are derived server-side so that weapon attacks scale sensibly.
- * Skill damage uses the raw skill_damage value from SkillLibrary (skills.bin)
- * boosted by the attacker's elemental attributes matching the skill's type,
- * mirroring the client's EffectsManager.increaseDamage() logic.
+ *   agility      = 9 + level                       (level only, no wind)
+ *   dodge%       = min(30, 5 + wind      * 0.4)    wind      → dodge
+ *   attack mult  = min(1.25, 1 + fire    * 0.0025) fire      → attack %
+ *   critical%    = min(30, 5 + lightning * 0.3)    lightning → critical chance
+ *   purify%      = min(40, level * 0.2 + water * 0.3)  water + level → purify chance
+ *   maxHP        = 60 + level * 40 + earth * 10    earth     → max HP
+ *   maxCP        = 60 + level * 40 + water * 20    water     → max CP
+ *   regen%       = min(1, earth * 0.01)            earth     → HP/CP regen per turn (% of max)
+ *
+ * Points: 1 per level, total points (wind+fire+lightning+water+earth) <= level.
+ * ATK / DEF stay level-based only, so no element adds to them.
  */
+const DODGE_CAP   = 30;
+const CRIT_CAP    = 30;
+const PURIFY_CAP  = 40;
+const REGEN_CAP   = 1;
+const FIRE_MULT_CAP = 1.25;
+
 function buildStats(char) {
   const lvl        = parseInt(char.level,           10) || 1;
   const earth      = parseInt(char.point_earth,     10) || 0;
@@ -25,17 +34,17 @@ function buildStats(char) {
   const lightning  = parseInt(char.point_lightning, 10) || 0;
   const fire       = parseInt(char.point_fire,      10) || 0;
 
-  const maxHp  = 60 + lvl * 40 + earth * 30;
-  const maxCp  = 60 + lvl * 40 + water * 30;
-  const agility  = 9 + lvl + wind;
-  const critPct  = parseFloat((5 + lightning * 0.4).toFixed(1));   // %
-  const dodgePct = parseFloat((5 + wind      * 0.4).toFixed(1));   // %
+  const maxHp    = 60 + lvl * 40 + earth * 10;
+  const maxCp    = 60 + lvl * 40 + water * 20;
+  const agility  = 9 + lvl;
+  const dodgePct = parseFloat(Math.min(DODGE_CAP, 5 + wind * 0.4).toFixed(2));
+  const critPct  = parseFloat(Math.min(CRIT_CAP, 5 + lightning * 0.3).toFixed(2));
+  const purifyPct = parseFloat(Math.min(PURIFY_CAP, lvl * 0.2 + water * 0.3).toFixed(2));
+  const regenPct = parseFloat(Math.min(REGEN_CAP, earth * 0.01).toFixed(2));
+  const fireMult = parseFloat(Math.min(FIRE_MULT_CAP, 1 + fire * 0.0025).toFixed(4));
 
-  // Attack power: fire and lightning are offensive elements
-  const atk = Math.floor(lvl * 5 + (fire + lightning) * 2);
-
-  // Defense: earth and water are defensive elements
-  const def = Math.floor(lvl * 2 + (earth + water));
+  const atk = Math.floor(lvl * 5);
+  const def = Math.floor(lvl * 2);
 
   return {
     maxHp,
@@ -45,9 +54,12 @@ function buildStats(char) {
     agility,
     critPct,
     dodgePct,
+    purifyPct,
+    regenPct,
+    fireMult,
     atk,
     def,
-    // Raw elemental points – kept for skill-type damage bonuses
+    // Raw points kept for reference / UI
     fire,
     lightning,
     wind,
@@ -108,14 +120,16 @@ function calcWeaponDamage(attackerStats, defenderStats) {
   const defReduction = Math.floor(defenderStats.def * 0.5);
   damage = Math.max(1, damage - defReduction);
 
+  // Fire = attack %
+  damage = Math.floor(damage * attackerStats.fireMult);
+
   // Apply active buff/debuff modifiers
   damage = applyDamageModifiers(damage, attackerStats, defenderStats);
 
-  // Critical hit
+  // Critical hit: fixed ×1.5
   const crit = Math.random() * 100 < attackerStats.critPct;
   if (crit) {
-    const critMult = 1 + (50 + attackerStats.lightning * 0.8) / 100;
-    damage = Math.floor(damage * critMult);
+    damage = Math.floor(damage * 1.5);
   }
 
   return { damage, crit, dodged: false };
@@ -136,8 +150,7 @@ function calcWeaponDamage(attackerStats, defenderStats) {
  * Returns { damage, crit, dodged }.
  */
 function calcSkillDamage(attackerStats, defenderStats, skillId) {
-  const skill     = SkillData.getSkill(skillId);
-  const skillType = skill.skill_type;
+  const skill = SkillData.getSkill(skillId);
 
   // Skills are harder to dodge (50 % of normal dodge chance)
   if (Math.random() * 100 < calcEffectiveDodge(defenderStats, attackerStats) * 0.5) {
@@ -147,17 +160,8 @@ function calcSkillDamage(attackerStats, defenderStats, skillId) {
   // Base damage: use skill_damage from data; fall back to atk-based estimate
   const base = skill.skill_damage > 0 ? skill.skill_damage : Math.floor(attackerStats.atk * 0.5);
 
-  // Elemental multiplier – mirrors client EffectsManager logic
-  let elementMult = 1.0;
-  elementMult += (attackerStats.fire * 0.4) / 100;   // fire passive always applies
-
-  switch (skillType) {
-    case 1: elementMult += attackerStats.wind      / 100; break;
-    case 2: elementMult += attackerStats.fire      / 100; break;
-    case 3: elementMult += attackerStats.lightning / 100; break;
-    case 4: elementMult += attackerStats.earth     / 100; break;
-    case 5: elementMult += attackerStats.water     / 100; break;
-  }
+  // Fire = attack % (applies to every skill). Element type no longer adds bonus.
+  const elementMult = attackerStats.fireMult;
 
   // ±15% variance
   const variance = 0.85 + Math.random() * 0.3;
@@ -170,11 +174,10 @@ function calcSkillDamage(attackerStats, defenderStats, skillId) {
   // Apply active buff/debuff modifiers
   damage = applyDamageModifiers(damage, attackerStats, defenderStats);
 
-  // Critical hit (base 50 % bonus + extra from lightning, mirrors calculateCriticalDamage)
+  // Critical hit: fixed ×1.5
   const crit = Math.random() * 100 < attackerStats.critPct;
   if (crit) {
-    const critMult = 1 + (50 + attackerStats.lightning * 0.8) / 100;
-    damage = Math.floor(damage * critMult);
+    damage = Math.floor(damage * 1.5);
   }
 
   return { damage, crit, dodged: false };

@@ -22,10 +22,10 @@ function buildCharacterInfoPayload(character) {
   const fire   = parseInt(character.point_fire,       10) || 0;
   const free   = parseInt(character.point_free,       10) || 0;
 
-  // Stat formulas mirror StatManager.as exactly
-  const maxHp    = 60 + lvl * 40 + earth * 30;
-  const maxCp    = 60 + lvl * 40 + water * 30;
-  const agility  = 9 + lvl + wind;
+  // Standard ruleset (see battle/StatsCalc.js): earth adds 10 HP per point, water 20 CP per point, agility = 9 + level
+  const maxHp    = 60 + lvl * 40 + earth * 10;
+  const maxCp    = 60 + lvl * 40 + water * 20;
+  const agility  = 9 + lvl;
   const maxSp    = Math.max(0, 1000 + (lvl - 80) * 40);  // sage points, 0 below level 80
 
   // Equipment IDs

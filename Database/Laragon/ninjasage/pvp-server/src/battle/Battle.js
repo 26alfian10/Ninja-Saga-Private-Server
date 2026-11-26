@@ -91,10 +91,14 @@ class Battle {
     this.host  = this._buildParticipant(host.socket,  host.character);
     this.enemy = this._buildParticipant(enemy.socket, enemy.character);
 
-    // Determine who goes first (highest agility; tie -> host)
-    this._activeParticipant = this.host.stats.agility >= this.enemy.stats.agility
-      ? this.host
-      : this.enemy;
+    // Determine who goes first: highest agility; equal agility -> random
+    if (this.host.stats.agility === this.enemy.stats.agility) {
+      this._activeParticipant = Math.random() < 0.5 ? this.host : this.enemy;
+    } else {
+      this._activeParticipant = this.host.stats.agility > this.enemy.stats.agility
+        ? this.host
+        : this.enemy;
+    }
 
     this._bindSocketListeners(this.host);
     this._bindSocketListeners(this.enemy);
@@ -283,6 +287,15 @@ class Battle {
     // Effects tick once per the affected player's own turn — ticking both players every
     // half-turn would halve all durations (a 3-turn stun would last only 1 stunned turn).
     const turnOverlays = this._applyPerTurnEffects(this._activeParticipant, opponent);
+
+    // Passive purify roll (chance = stats.purifyPct, from level + water).
+    // Runs before the skip check so a stun/lock can be escaped on the turn it would apply.
+    const purifyPct = this._activeParticipant.stats.purifyPct || 0;
+    if (purifyPct > 0 && Math.random() * 100 < purifyPct) {
+      this._activeParticipant.buffs = this._activeParticipant.buffs.filter(
+        b => b.type !== 'Debuff' || b.no_disperse
+      );
+    }
 
     // Capture skip-effect state BEFORE decrementing durations so that a buff
     // with duration=1 still causes one full forced-skip before being removed.
@@ -1079,6 +1092,26 @@ class Battle {
    */
   _applyPerTurnEffects(participant, opponent) {
     const overlays = [];
+
+    // Passive regen from earth: % of max HP and max CP each own turn.
+    // Blocked by the same heal-block effects as HoT.
+    const regenPct = participant.stats.regenPct || 0;
+    if (regenPct > 0) {
+      const regenBlocked = participant.buffs.some(
+        b => b.duration > 0 && HEAL_BLOCK_EFFECTS.has(b.effect)
+      );
+      if (!regenBlocked) {
+        const hpHeal = Math.floor(participant.stats.maxHp * regenPct / 100);
+        const cpHeal = Math.floor(participant.stats.maxCp * regenPct / 100);
+        if (hpHeal > 0) {
+          participant.stats.hp = Math.min(participant.stats.maxHp, participant.stats.hp + hpHeal);
+          overlays.push({ id: participant.character.id, icon: 'h', amount: hpHeal, color: 65280 });
+        }
+        if (cpHeal > 0) {
+          participant.stats.cp = Math.min(participant.stats.maxCp, participant.stats.cp + cpHeal);
+        }
+      }
+    }
 
     for (const buff of participant.buffs) {
       if (buff.duration <= 0) continue;
