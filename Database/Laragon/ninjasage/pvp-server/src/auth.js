@@ -29,7 +29,7 @@ async function validateSession(charId, sessionKey) {
             c.equipment_weapon, c.equipment_back, c.equipment_accessory,
             c.equipment_skills, c.equipment_pet,
             c.talent_1, c.talent_2, c.talent_3,
-            c.fighting_style, c.senjutsu_type,
+            c.fighting_style, c.senjutsu_type, c.active_fs_node, c.active_bl_node,
             c.pvp_trophy, c.pvp_played, c.pvp_won, c.pvp_lost,
             c.hair_style, c.hair_color, c.skin_color,
             c.equipment_clothing,
