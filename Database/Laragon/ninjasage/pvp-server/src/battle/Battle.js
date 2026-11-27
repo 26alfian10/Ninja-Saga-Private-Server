@@ -5,6 +5,7 @@ const config    = require('../config');
 const StatsCalc = require('./StatsCalc');
 const TrophyCalc = require('./TrophyCalc');
 const NLE = require('./NinjaLegacyEffects');
+const NLA = require('./NinjaLegacyActive');
 const SkillData = require('../SkillData');
 const { buildCharacterInfoPayload } = require('../characterInfo');
 const db        = require('../db');
@@ -140,6 +141,12 @@ class Battle {
   _bindSocketListeners(participant) {
     const { socket } = participant;
     const battleId = this.id;
+
+    socket.on('Battle.action.activeNode', (data) => {
+      if (!this.running || data.battle_id !== battleId) return;
+      if (this._activeParticipant !== participant) return;
+      this._handleActive(participant, data.node_id);
+    });
 
     socket.on('Battle.action.weapon',  (data) => {
       if (!this.running || data.battle_id !== battleId) return;
@@ -687,6 +694,80 @@ class Battle {
       this._scheduleEndAfterAnimation(attacker);
       return;
     }
+
+    this._switchTurn();
+  }
+
+  /**
+   * Skill aktif Fighting Style / Bloodline (satu node per pohon).
+   */
+  _handleActive(attacker, nodeId) {
+    this._stopTurnTimer();
+    const node = NLA.ACTIVE[nodeId];
+    const allowed = NLA.allowedNodes(attacker.character);
+
+    const fail = (reason) => {
+      attacker.socket.emit('Battle.action.activeNode', { id: attacker.character.id, error: reason });
+      attacker.socket.emit('Battle.action.ambush', { id: attacker.character.id });
+      this._startTurnTimer(attacker);
+    };
+
+    if (!node || !allowed.includes(nodeId)) return fail('Active node not available');
+    if ((attacker.cooldowns[nodeId] || 0) > 0) return fail('Active node on cooldown');
+    if (attacker.stats.cp < node.cp) return fail('Not enough CP');
+
+    attacker.stats.cp = Math.max(0, attacker.stats.cp - node.cp);
+    attacker.cooldowns[nodeId] = node.cooldown;
+
+    const defender = this._getOpponent(attacker);
+    attacker.stats.activeBuffs = attacker.buffs;
+    defender.stats.activeBuffs = defender.buffs;
+
+    const { damage, crit, dodged } = StatsCalc.calcActiveDamage(
+      attacker.stats, defender.stats, node.pct, node.extraCrit || 0
+    );
+
+    const extraOverlays = [];
+    if (!dodged && damage > 0) {
+      defender.stats.hp = Math.max(0, defender.stats.hp - damage);
+      extraOverlays.push(...this._applyCounterEffects(attacker, defender, damage));
+    }
+
+    if (!dodged) {
+      // Efek node (freeze, weaken, buff diri, dll.) lewat jalur efek yang sama dengan skill
+      const effects = node.effects.map(x => ({ ...x }));
+      this._applyEffectList(effects, attacker, defender, dodged);
+    }
+
+    const payload = {
+      id:       attacker.character.id,
+      action:   'activeNode',
+      nodeId,
+      stat:     { hp: attacker.stats.hp, cp: attacker.stats.cp },
+      targets:  [defender.character.id],
+      dodged,
+      crit,
+      overlays: [
+        ...(!dodged && damage > 0
+          ? [{ id: defender.character.id, icon: 'd', txt: String(damage), color: crit ? 16776960 : 16711680 }]
+          : []),
+        ...extraOverlays,
+      ],
+      stats: [
+        { id: attacker.character.id, stat: { hp: attacker.stats.hp, cp: attacker.stats.cp } },
+        { id: defender.character.id, stat: { hp: defender.stats.hp, cp: defender.stats.cp } },
+      ],
+    };
+
+    this._logAction('activeNode', payload);
+    this._broadcastAll('Battle.action.activeNode', payload);
+    this._awaitingFinished = true;
+    this._startAnimationTimer();
+
+    this._tryRebirth(attacker);
+    this._tryRebirth(defender);
+    if (attacker.stats.hp <= 0) { this._scheduleEndAfterAnimation(defender); return; }
+    if (!dodged && defender.stats.hp <= 0) { this._scheduleEndAfterAnimation(attacker); return; }
 
     this._switchTurn();
   }

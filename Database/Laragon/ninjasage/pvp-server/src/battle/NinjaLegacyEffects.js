@@ -66,7 +66,10 @@ function effectiveAgility(participant) {
   const slow = (participant.buffs || [])
     .filter(x => x.effect === 'nl_slow' && x.duration > 0)
     .reduce((sum, x) => sum + (Number(x.amount) || 0), 0);
-  return Math.max(0, base - slow);
+  const up = (participant.buffs || [])
+    .filter(x => x.effect === 'nl_agility_up' && x.duration > 0)
+    .reduce((sum, x) => sum + (Number(x.amount) || 0), 0);
+  return Math.max(0, base + up - slow);
 }
 
 module.exports = { toEngineEffect, weaponEffectsFor, applyHaste, effectiveAgility, ENGINE_NAME };

@@ -199,7 +199,7 @@ function calcEffectiveDodge(defenderStats, attackerStats) {
   const DODGE_UP = new Set([
     'reflexes', 'flexible', 'energize', 'pet_energize',
     'evade', 'overwhelm', 'meditation', 'peace', 'invincible',
-    'nl_focus',
+    'nl_focus', 'nl_dodge_up',
   ]);
   const DODGE_DOWN = new Set([
     'darkness', 'blind', 'pet_blind', 'slow', 'muddy',
@@ -229,14 +229,30 @@ function calcEffectiveDodge(defenderStats, attackerStats) {
  * Returns { damage, crit, dodged }.
  */
 function calcWeaponDamage(attackerStats, defenderStats, weaponDamageRaw = attackerStats.weaponDamageRaw || 0) {
+  const baseRaw = Math.max(0, Math.floor(weaponDamageRaw) || 0) + attackerStats.atk;
+  return resolveHit(attackerStats, defenderStats, baseRaw, 0);
+}
+
+/**
+ * Skill aktif Fighting Style / Bloodline: damage = persen dari ATK.
+ * extraCrit adalah tambahan crit% untuk serangan ini saja.
+ */
+function calcActiveDamage(attackerStats, defenderStats, pct, extraCrit = 0) {
+  const baseRaw = Math.floor(attackerStats.atk * pct / 100);
+  return resolveHit(attackerStats, defenderStats, baseRaw, extraCrit);
+}
+
+/**
+ * Rumus serangan bersama: dodge, variance, DEF, fire, modifier, dan crit.
+ */
+function resolveHit(attackerStats, defenderStats, baseRaw, extraCrit = 0) {
   // Check dodge first (factoring in active buff/debuff modifiers)
   if (Math.random() * 100 < calcEffectiveDodge(defenderStats, attackerStats)) {
     return { damage: 0, crit: false, dodged: true };
   }
 
-  // Base damage = damage dasar weapon + ATK raw, dengan variance ±20%
+  // Base damage dengan variance ±20%
   const variance = 0.8 + Math.random() * 0.4;
-  const baseRaw = Math.max(0, Math.floor(weaponDamageRaw) || 0) + attackerStats.atk;
   let damage = Math.floor(baseRaw * variance);
 
   // Defense reduction (diminishing returns)
@@ -249,9 +265,9 @@ function calcWeaponDamage(attackerStats, defenderStats, weaponDamageRaw = attack
   // Apply active buff/debuff modifiers
   damage = applyDamageModifiers(damage, attackerStats, defenderStats);
 
-  // Critical hit: fixed ×1.5
+  // Critical hit: fixed ×1.5 (+ critDmgPct, + focus, + extraCrit)
   const focusBuff = (attackerStats.activeBuffs || []).find(b => b.effect === 'nl_focus' && b.duration > 0);
-  const critChance = attackerStats.critPct + (focusBuff ? focusBuff.amount : 0);
+  const critChance = attackerStats.critPct + (focusBuff ? focusBuff.amount : 0) + extraCrit;
   const crit = Math.random() * 100 < critChance;
   if (crit) {
     damage = Math.floor(damage * (1.5 + (attackerStats.critDmgPct || 0) / 100));
@@ -410,6 +426,7 @@ module.exports = {
   buildStats,
   calcEffectiveDodge,
   calcWeaponDamage,
+  calcActiveDamage,
   calcSkillDamage,
   skillCpCost,
   getSkillCooldown,
