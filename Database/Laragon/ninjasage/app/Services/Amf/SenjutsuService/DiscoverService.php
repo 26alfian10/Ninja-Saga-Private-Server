@@ -11,9 +11,11 @@ class DiscoverService
     use ValidatesSession;
 
     private const REQUIRE_LEVEL = 80;
+    // Bloodline (Ninja Legacy) menggantikan toad dan snake. Harga dalam token.
     private const COSTS = [
-        'toad' => ['gold' => 2000000, 'token' => 0],
-        'snake' => ['gold' => 2000000, 'token' => 0],
+        'dragon'  => ['gold' => 0, 'token' => 1500],
+        'phoenix' => ['gold' => 0, 'token' => 2000],
+        'kitsune' => ['gold' => 0, 'token' => 2500],
     ];
 
     /**

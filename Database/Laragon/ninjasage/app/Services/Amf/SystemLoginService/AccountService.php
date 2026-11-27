@@ -44,6 +44,8 @@ class AccountService
                 'character_talent_1' => $char->talent_1 ?: null,
                 'character_talent_2' => $char->talent_2 ?: null,
                 'character_talent_3' => $char->talent_3 ?: null,
+                'character_fighting_style' => $char->fighting_style ?: null,
+                'character_bloodline' => $char->senjutsu_type ?: null,
                 'character_gold' => $char->gold,
                 'character_tp' => $char->tp,
             ];
