@@ -322,6 +322,8 @@ class Battle {
     }
 
     // Check for deaths caused by DoT/HoT
+    this._tryRebirth(this._activeParticipant);
+    this._tryRebirth(opponent);
     if (this._activeParticipant.stats.hp <= 0 || opponent.stats.hp <= 0) {
       const winner = this._activeParticipant.stats.hp > 0
         ? this._activeParticipant
@@ -504,6 +506,8 @@ class Battle {
     this._startAnimationTimer();
 
     // Check deaths (attacker can die from serene_mind or counter-effects like kekkai)
+    this._tryRebirth(attacker);
+    this._tryRebirth(defender);
     if (attacker.stats.hp <= 0) {
       this._scheduleEndAfterAnimation(defender);
       return;
@@ -673,6 +677,8 @@ class Battle {
     this._sendUpdateInfo(attacker);
 
     // Check deaths (attacker can die from serene_mind or counter-effects)
+    this._tryRebirth(attacker);
+    this._tryRebirth(defender);
     if (attacker.stats.hp <= 0) {
       this._scheduleEndAfterAnimation(defender);
       return;
@@ -1287,8 +1293,38 @@ class Battle {
    *
    * Returns an array of overlay objects for the client.
    */
+  /**
+   * Phoenix Rebirth: sekali per battle. Saat HP habis, bangkit dengan 20% max HP,
+   * lalu max HP turun 30%.
+   */
+  _tryRebirth(participant) {
+    if (participant.stats.hp > 0) return false;
+    if (participant.character.senjutsu_type !== 'phoenix') return false;
+    if (participant._rebirthUsed) return false;
+    participant._rebirthUsed = true;
+    const orig = participant.stats.maxHp;
+    participant.stats.maxHp = Math.floor(orig * 0.7);
+    participant.stats.hp = Math.max(1, Math.floor(orig * 0.2));
+    participant.stats.cp = Math.min(participant.stats.cp, participant.stats.maxCp);
+    return true;
+  }
+
+  /**
+   * Kitsune Fox Mirror: 25% peluang saat kena, serangan balik 60% ATK.
+   */
+  _tryFoxMirror(attacker, defender) {
+    if (defender.character.senjutsu_type !== 'kitsune') return null;
+    if (defender.stats.hp <= 0 || attacker.stats.hp <= 0) return null;
+    if (Math.random() * 100 >= 25) return null;
+    const dmg = Math.max(1, Math.floor(defender.stats.atk * 0.6) - Math.floor(attacker.stats.def * 0.5));
+    attacker.stats.hp = Math.max(0, attacker.stats.hp - dmg);
+    return { id: attacker.character.id, icon: 'd', txt: String(dmg), color: 16711680 };
+  }
+
   _applyCounterEffects(attacker, defender, damage) {
     const overlays = [];
+    const mirror = this._tryFoxMirror(attacker, defender);
+    if (mirror) overlays.push(mirror);
 
     for (const b of defender.buffs) {
       if (b.duration <= 0) continue;
