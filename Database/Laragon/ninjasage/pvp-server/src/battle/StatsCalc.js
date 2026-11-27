@@ -21,7 +21,7 @@ const NL = require('../data/ninjaLegacyItems');
  * Points: 1 per level, total points (wind+fire+lightning+water+earth) <= level.
  * ATK / DEF stay level-based only, so no element adds to them.
  */
-const DODGE_CAP   = 30;
+const DODGE_CAP   = 75;
 const CRIT_CAP    = 30;
 const PURIFY_CAP  = 40;
 const REGEN_CAP   = 1;
@@ -217,6 +217,9 @@ function calcEffectiveDodge(defenderStats, attackerStats) {
     if (b.duration <= 0) continue;
     if (b.type === 'Debuff' && ACCURACY_DOWN.has(b.effect) && b.calc_type === 'percent') dodge += b.amount;
   }
+
+  // Ninja Legacy accuracy: setiap 1% accuracy attacker mengurangi 1 poin dodge defender
+  dodge -= (attackerStats.accuracyPct || 0);
 
   return Math.max(0, Math.min(95, dodge));
 }

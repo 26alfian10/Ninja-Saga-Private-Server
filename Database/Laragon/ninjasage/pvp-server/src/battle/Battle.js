@@ -1407,8 +1407,19 @@ class Battle {
   // ─────────────────────────────────────────────────────
 
   _switchTurn() {
-    this._activeParticipant =
-      this._activeParticipant === this.host ? this.enemy : this.host;
+    // Urutan jalan dicek ulang tiap giliran (agility efektif, sudah termasuk Slow).
+    // Peserta yang lebih cepat boleh jalan dua kali berturut-turut, lalu bergantian.
+    const current = this._activeParticipant;
+    const other   = current === this.host ? this.enemy : this.host;
+    const extraAlreadyUsed = this._extraTurnFor === current;
+    const faster = NLE.effectiveAgility(current) > NLE.effectiveAgility(other);
+
+    if (faster && !extraAlreadyUsed) {
+      this._extraTurnFor = current; // tetap di peserta yang sama untuk satu giliran lagi
+      return;
+    }
+    this._extraTurnFor = null;
+    this._activeParticipant = other;
   }
 
   _scheduleEndAfterAnimation(winner) {
