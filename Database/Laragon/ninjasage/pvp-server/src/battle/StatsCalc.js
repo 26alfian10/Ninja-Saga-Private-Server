@@ -254,7 +254,7 @@ function calcWeaponDamage(attackerStats, defenderStats, weaponDamageRaw = attack
   const critChance = attackerStats.critPct + (focusBuff ? focusBuff.amount : 0);
   const crit = Math.random() * 100 < critChance;
   if (crit) {
-    damage = Math.floor(damage * 1.5);
+    damage = Math.floor(damage * (1.5 + (attackerStats.critDmgPct || 0) / 100));
   }
 
   return { damage, crit, dodged: false };
@@ -370,6 +370,9 @@ function applyDamageModifiers(damage, attackerStats, defenderStats) {
       if (b.calc_type === 'percent') multiplier += b.amount / 100;
     }
   }
+
+  // Passive Fighting Style / Bloodline: damage yang diterima turun (persen)
+  if (defenderStats.dmgTakenPct) multiplier -= defenderStats.dmgTakenPct / 100;
 
   // Ninja Legacy guard raw: pengurangan damage flat setelah pengali
   let flatGuard = 0;
