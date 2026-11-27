@@ -26,6 +26,71 @@ const PURIFY_CAP  = 40;
 const REGEN_CAP   = 1;
 const FIRE_MULT_CAP = 1.25;
 
+// Node aliran dihitung di level 10 (asumsi, sama dengan default dashboard).
+// Node bloodline memakai level karakter.
+const STYLE_NODE_LV = 10;
+
+/**
+ * Passive aliran (fighting_style) dan bloodline (senjutsu_type).
+ * Angka sama dengan dashboard simulasi. Hanya passive; skill aktif dan
+ * chance effect dipasang di Battle.js.
+ */
+function styleBonuses(char, lvl) {
+  const s = {
+    maxHpPct: 0, maxCpPct: 0, atkPct: 0, agility: 0,
+    dodgePct: 0, critPct: 0, critDmgPct: 0,
+    dmgTakenPct: 0, regenPct: 0, purifyPct: 0,
+  };
+  const capped = (base, per, cap, lv) => Math.min(cap, base + per * (lv - 1));
+
+  switch (char.fighting_style) {
+    case 'iron':
+      s.dmgTakenPct += capped(2, 0.25, 5, STYLE_NODE_LV); // Tiger Hide
+      s.maxHpPct    += 3;                                 // Iron Ridge
+      break;
+    case 'crimson':
+      s.atkPct     += capped(3, 0.5, 6, STYLE_NODE_LV);   // Demon Blood
+      s.regenPct   += capped(0.5, 0.05, 1, STYLE_NODE_LV); // Ember Eyes
+      s.critDmgPct += 5;                                  // Last Stand
+      break;
+    case 'hawk':
+      s.dodgePct += capped(2, 0.2, 4, STYLE_NODE_LV);     // Hawk Eye
+      s.agility  += 3;                                    // Sky Guard
+      break;
+    case 'frost':
+      s.purifyPct += capped(3, 0.3, 6, STYLE_NODE_LV);    // Frost Blood
+      s.maxCpPct  += 3;                                   // Permafrost
+      break;
+    case 'titan':
+      s.dmgTakenPct += capped(3, 0.3, 6, STYLE_NODE_LV);  // Titan Core
+      s.atkPct      += 5;                                 // Titan Vigor
+      break;
+    case 'shadow':
+      s.dodgePct += capped(2, 0.2, 6, STYLE_NODE_LV);     // Shadow Veil
+      s.critPct  += 3;                                    // Shadow Step
+      break;
+  }
+
+  switch (char.senjutsu_type) {
+    case 'dragon':
+      s.dmgTakenPct += capped(2, 0.25, 5, lvl);           // Dragon Scale
+      s.maxHpPct    += 3;                                 // Wyrm Hide
+      s.regenPct    += 0.3;                               // Dragon Heart
+      break;
+    case 'phoenix':
+      s.regenPct += capped(0.2, 0.02, 0.4, lvl);          // Ashen Core
+      s.dodgePct += 3;                                    // Ember Wing
+      s.atkPct   += 1;                                    // Eternal Flame
+      break;
+    case 'kitsune':
+      s.purifyPct += capped(2, 0.2, 4, lvl);              // Fox Wit
+      s.dodgePct  += 2;                                   // Illusion Tail
+      break;
+  }
+
+  return s;
+}
+
 function buildStats(char) {
   const lvl        = parseInt(char.level,           10) || 1;
   const earth      = parseInt(char.point_earth,     10) || 0;
@@ -46,19 +111,26 @@ function buildStats(char) {
   const atk = Math.floor(lvl * 5);
   const def = Math.floor(lvl * 2);
 
+  const s = styleBonuses(char, lvl);
+  const finalMaxHp = Math.round(maxHp * (1 + s.maxHpPct / 100));
+  const finalMaxCp = Math.round(maxCp * (1 + s.maxCpPct / 100));
+
   return {
-    maxHp,
-    maxCp,
-    hp:       maxHp,
-    cp:       maxCp,
-    agility,
-    critPct,
-    dodgePct,
-    purifyPct,
-    regenPct,
+    maxHp:    finalMaxHp,
+    maxCp:    finalMaxCp,
+    hp:       finalMaxHp,
+    cp:       finalMaxCp,
+    agility:  agility + s.agility,
+    critPct:  Math.min(CRIT_CAP, critPct + s.critPct),
+    dodgePct: Math.min(DODGE_CAP, dodgePct + s.dodgePct),
+    purifyPct: Math.min(PURIFY_CAP, purifyPct + s.purifyPct),
+    regenPct:  Math.min(REGEN_CAP, regenPct + s.regenPct),
     fireMult,
-    atk,
+    atk:      Math.floor(atk * (1 + s.atkPct / 100)),
     def,
+    // Passive yang belum dipasang di Battle.js (Tiger Hide, Last Stand, dan lainnya)
+    critDmgPct:  s.critDmgPct,
+    dmgTakenPct: s.dmgTakenPct,
     // Raw points kept for reference / UI
     fire,
     lightning,
