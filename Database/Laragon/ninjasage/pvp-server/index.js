@@ -11,6 +11,7 @@ const LobbyManager     = require('./src/LobbyManager');
 const RoomManager      = require('./src/RoomManager');
 const MatchmakingQueue = require('./src/MatchmakingQueue');
 const SkillData        = require('./src/SkillData');
+const ActiveNodeSettings = require('./src/ActiveNodeSettings');
 
 // Load skill + skill-effect data from the compiled game-data bin files.
 // This must run before any Battle is created so that StatsCalc can look up
@@ -91,6 +92,7 @@ pvp.on('connection', (socket) => {
   socket.on('Room.skills.list',     ()     => guardAuth(socket, () => roomManager.getSkillsList(socket)));
   socket.on('Room.skills.set',      (data) => guardAuth(socket, () => roomManager.setSkills(socket, data)));
   socket.on('Room.countdown.start', ()     => guardAuth(socket, () => roomManager.startCountdown(socket)));
+  socket.on('Character.activeNode.set', (data) => guardAuth(socket, () => ActiveNodeSettings.setActiveNode(socket, data)));
 
   // ── Matchmaking ─────────────────────────────────────────────────────────────
   socket.on('Battle.startMatchMaking', (data) => guardAuth(socket, () => matchmakingQueue.join(socket, data)));
