@@ -1,6 +1,7 @@
 'use strict';
 
 const SkillData = require('../SkillData');
+const NL = require('../data/ninjaLegacyItems');
 
 /**
  * Server-side stat calculator.
@@ -91,6 +92,48 @@ function styleBonuses(char, lvl) {
   return s;
 }
 
+
+/**
+ * Bonus stat dari item Ninja Legacy. Hanya efek stat pasif yang dihitung di sini.
+ * Efek control, DOT, dan burst dipasang di Battle.js.
+ */
+function itemStatBonuses(item, acc) {
+  if (!item) return acc;
+  if (item.damage_raw) acc.weaponDamageRaw = (acc.weaponDamageRaw || 0) + item.damage_raw;
+  for (const e of item.effects || []) {
+    const v = Number(e.amount) || 0;
+    switch (e.id) {
+      case 'accuracy':  acc.accuracyPct += v; break;
+      case 'crit':      acc.critPct     += v; break;
+      case 'dodge':     acc.dodgePct    += v; break;
+      case 'atk':       if (e.calc_type === 'raw') acc.atkRaw += v; else acc.atkPct += v; break;
+      case 'def':       if (e.calc_type === 'raw') acc.defRaw += v; else acc.defPct += v; break;
+      case 'max_hp':    acc.maxHpPct += v; break;
+      case 'max_cp':    acc.maxCpPct += v; break;
+      case 'hp_raw':    acc.maxHpRaw += v; break;
+      case 'cp_raw':    acc.maxCpRaw += v; break;
+      case 'purify':    acc.purifyPct += v; break;
+      case 'agility':   acc.agility   += v; break;
+      case 'regen':     acc.regenPct  += v; break;
+      case 'damage_raw': acc.atkRaw   += v; break;
+      default: break;
+    }
+  }
+  return acc;
+}
+
+function equipmentBonuses(char) {
+  const acc = {
+    accuracyPct: 0, critPct: 0, dodgePct: 0, atkPct: 0, atkRaw: 0,
+    defPct: 0, defRaw: 0, maxHpPct: 0, maxCpPct: 0, maxHpRaw: 0, maxCpRaw: 0,
+    purifyPct: 0, agility: 0, regenPct: 0, weaponDamageRaw: 0,
+  };
+  itemStatBonuses(NL.getWeapon(char.equipment_weapon), acc);
+  itemStatBonuses(NL.getBackItem(char.equipment_back), acc);
+  itemStatBonuses(NL.getAccessory(char.equipment_accessory), acc);
+  return acc;
+}
+
 function buildStats(char) {
   const lvl        = parseInt(char.level,           10) || 1;
   const earth      = parseInt(char.point_earth,     10) || 0;
@@ -112,22 +155,25 @@ function buildStats(char) {
   const def = Math.floor(lvl * 2);
 
   const s = styleBonuses(char, lvl);
-  const finalMaxHp = Math.round(maxHp * (1 + s.maxHpPct / 100));
-  const finalMaxCp = Math.round(maxCp * (1 + s.maxCpPct / 100));
+  const e = equipmentBonuses(char);
+  const finalMaxHp = Math.round((maxHp + e.maxHpRaw) * (1 + (s.maxHpPct + e.maxHpPct) / 100));
+  const finalMaxCp = Math.round((maxCp + e.maxCpRaw) * (1 + (s.maxCpPct + e.maxCpPct) / 100));
 
   return {
     maxHp:    finalMaxHp,
     maxCp:    finalMaxCp,
     hp:       finalMaxHp,
     cp:       finalMaxCp,
-    agility:  agility + s.agility,
-    critPct:  Math.min(CRIT_CAP, critPct + s.critPct),
-    dodgePct: Math.min(DODGE_CAP, dodgePct + s.dodgePct),
-    purifyPct: Math.min(PURIFY_CAP, purifyPct + s.purifyPct),
-    regenPct:  Math.min(REGEN_CAP, regenPct + s.regenPct),
+    agility:  agility + s.agility + e.agility,
+    critPct:  Math.min(CRIT_CAP, critPct + s.critPct + e.critPct),
+    dodgePct: Math.min(DODGE_CAP, dodgePct + s.dodgePct + e.dodgePct),
+    purifyPct: Math.min(PURIFY_CAP, purifyPct + s.purifyPct + e.purifyPct),
+    regenPct:  Math.min(REGEN_CAP, regenPct + s.regenPct + e.regenPct),
     fireMult,
-    atk:      Math.floor(atk * (1 + s.atkPct / 100)),
-    def,
+    atk:      Math.floor((atk + e.atkRaw) * (1 + (s.atkPct + e.atkPct) / 100)),
+    def:      Math.floor((def + e.defRaw) * (1 + e.defPct / 100)),
+    accuracyPct: e.accuracyPct,
+    weaponDamageRaw: e.weaponDamageRaw,
     // Passive yang belum dipasang di Battle.js (Tiger Hide, Last Stand, dan lainnya)
     critDmgPct:  s.critDmgPct,
     dmgTakenPct: s.dmgTakenPct,
@@ -153,10 +199,11 @@ function calcEffectiveDodge(defenderStats, attackerStats) {
   const DODGE_UP = new Set([
     'reflexes', 'flexible', 'energize', 'pet_energize',
     'evade', 'overwhelm', 'meditation', 'peace', 'invincible',
+    'nl_focus',
   ]);
   const DODGE_DOWN = new Set([
     'darkness', 'blind', 'pet_blind', 'slow', 'muddy',
-    'embrace', 'dark_curse',
+    'embrace', 'dark_curse', 'nl_hinder',
   ]);
   // These debuffs on the attacker reduce accuracy (= defender dodges more)
   const ACCURACY_DOWN = new Set(['darkness', 'blind', 'pet_blind']);
@@ -178,15 +225,16 @@ function calcEffectiveDodge(defenderStats, attackerStats) {
  * Calculate weapon-attack damage.
  * Returns { damage, crit, dodged }.
  */
-function calcWeaponDamage(attackerStats, defenderStats) {
+function calcWeaponDamage(attackerStats, defenderStats, weaponDamageRaw = attackerStats.weaponDamageRaw || 0) {
   // Check dodge first (factoring in active buff/debuff modifiers)
   if (Math.random() * 100 < calcEffectiveDodge(defenderStats, attackerStats)) {
     return { damage: 0, crit: false, dodged: true };
   }
 
-  // Base damage with ±20% variance
+  // Base damage = damage dasar weapon + ATK raw, dengan variance ±20%
   const variance = 0.8 + Math.random() * 0.4;
-  let damage = Math.floor(attackerStats.atk * variance);
+  const baseRaw = Math.max(0, Math.floor(weaponDamageRaw) || 0) + attackerStats.atk;
+  let damage = Math.floor(baseRaw * variance);
 
   // Defense reduction (diminishing returns)
   const defReduction = Math.floor(defenderStats.def * 0.5);
@@ -199,7 +247,9 @@ function calcWeaponDamage(attackerStats, defenderStats) {
   damage = applyDamageModifiers(damage, attackerStats, defenderStats);
 
   // Critical hit: fixed ×1.5
-  const crit = Math.random() * 100 < attackerStats.critPct;
+  const focusBuff = (attackerStats.activeBuffs || []).find(b => b.effect === 'nl_focus' && b.duration > 0);
+  const critChance = attackerStats.critPct + (focusBuff ? focusBuff.amount : 0);
+  const crit = Math.random() * 100 < critChance;
   if (crit) {
     damage = Math.floor(damage * 1.5);
   }
@@ -276,15 +326,18 @@ function applyDamageModifiers(damage, attackerStats, defenderStats) {
     'taijutsu_strengthen', 'senjutsu_strengthen',
     'concentration',    // skill-damage increase buff (40%)
     'attention',        // accuracy/damage buff (30%)
+    'nl_power',         // Ninja Legacy: ATK dan damage naik
   ]);
   const DAMAGE_DOWN_EFFECTS = new Set([
     'protection', 'defense_up', 'turtle', 'absorb_damage',
     'plus_protection', 'tolerance',
+    'nl_guard',         // Ninja Legacy: damage diterima turun (persen)
   ]);
-  const WEAKEN_EFFECTS = new Set(['weaken', 'conduction', 'vulnerable', 'infection']);
+  const WEAKEN_EFFECTS = new Set(['weaken', 'conduction', 'vulnerable', 'infection', 'nl_expose']);
   // Debuffs applied to the attacker that reduce their outgoing damage
   const ATTACKER_DEBUFF_DOWN = new Set([
     'numb', 'disorient', 'dark_curse', 'embrace', 'holdback', 'ecstasy',
+    'nl_weaken',        // Ninja Legacy: damage keluar turun
   ]);
 
   let multiplier = 1.0;
@@ -315,7 +368,15 @@ function applyDamageModifiers(damage, attackerStats, defenderStats) {
     }
   }
 
-  return Math.max(1, Math.floor(damage * Math.max(0, multiplier)));
+  // Ninja Legacy guard raw: pengurangan damage flat setelah pengali
+  let flatGuard = 0;
+  for (const b of (defenderStats.activeBuffs || [])) {
+    if (b.duration > 0 && b.type === 'Buff' && b.effect === 'nl_guard' && b.calc_type === 'raw') {
+      flatGuard += Number(b.amount) || 0;
+    }
+  }
+
+  return Math.max(1, Math.floor(damage * Math.max(0, multiplier)) - flatGuard);
 }
 
 /**

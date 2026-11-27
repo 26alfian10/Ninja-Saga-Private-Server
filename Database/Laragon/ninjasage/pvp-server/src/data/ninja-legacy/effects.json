@@ -1,0 +1,204 @@
+{
+  "stun": {
+    "name": "Stun",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "control",
+    "calc_type": "none",
+    "default_duration": 1,
+    "chance_based": true
+  },
+  "silence": {
+    "name": "Silence",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "control",
+    "calc_type": "none",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "sleep": {
+    "name": "Sleep",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "control",
+    "calc_type": "none",
+    "default_duration": 1,
+    "chance_based": true
+  },
+  "freeze": {
+    "name": "Freeze",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "control",
+    "calc_type": "none",
+    "default_duration": 2,
+    "chance_based": false,
+    "description": "Target tidak bisa jalan selama durasi. Tidak ada pengurangan damage."
+  },
+  "chaos": {
+    "name": "Chaos",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "control",
+    "calc_type": "none",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "burn": {
+    "name": "Burn",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "dot",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "burst": {
+    "name": "Burst",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "burst",
+    "calc_type": "percent",
+    "default_duration": 0,
+    "chance_based": true
+  },
+  "weaken": {
+    "name": "Weaken",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "debuff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "expose": {
+    "name": "Expose",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "debuff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "hinder": {
+    "name": "Hinder",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "debuff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "slow": {
+    "name": "Slow",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "debuff",
+    "calc_type": "raw",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "disperse": {
+    "name": "Disperse",
+    "type": "Debuff",
+    "target": "enemy",
+    "kind": "disperse",
+    "calc_type": "none",
+    "default_duration": 0,
+    "chance_based": true
+  },
+  "accuracy": {
+    "name": "Accuracy",
+    "type": "Buff",
+    "target": "self",
+    "kind": "buff",
+    "calc_type": "percent",
+    "default_duration": 0,
+    "chance_based": false
+  },
+  "atk": {
+    "name": "ATK",
+    "type": "Buff",
+    "target": "self",
+    "kind": "buff",
+    "calc_type": "percent",
+    "default_duration": 0,
+    "chance_based": false
+  },
+  "power": {
+    "name": "Power",
+    "type": "Buff",
+    "target": "self",
+    "kind": "buff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "guard": {
+    "name": "Guard",
+    "type": "Buff",
+    "target": "self",
+    "kind": "buff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "haste": {
+    "name": "Haste",
+    "type": "Buff",
+    "target": "self",
+    "kind": "buff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "focus": {
+    "name": "Focus",
+    "type": "Buff",
+    "target": "self",
+    "kind": "buff",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "heal_hp": {
+    "name": "Heal HP",
+    "type": "Buff",
+    "target": "self",
+    "kind": "heal",
+    "calc_type": "percent",
+    "default_duration": 0,
+    "chance_based": false
+  },
+  "hot": {
+    "name": "HoT",
+    "type": "Buff",
+    "target": "self",
+    "kind": "hot",
+    "calc_type": "percent",
+    "default_duration": 2,
+    "chance_based": false
+  },
+  "heal_cp": {
+    "name": "Heal CP",
+    "type": "Buff",
+    "target": "self",
+    "kind": "heal",
+    "calc_type": "percent",
+    "default_duration": 0,
+    "chance_based": false
+  },
+  "purify": {
+    "name": "Purify",
+    "type": "Buff",
+    "target": "self",
+    "kind": "purify",
+    "calc_type": "none",
+    "default_duration": 0,
+    "chance_based": false
+  },
+  "stat": {
+    "note": "Buff stat pasif: accuracy, crit, dodge, atk, def, max_hp, max_cp, purify, agility, damage_raw, hp_raw, cp_raw, regen"
+  }
+}

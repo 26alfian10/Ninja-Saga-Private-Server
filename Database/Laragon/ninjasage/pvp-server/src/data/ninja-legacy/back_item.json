@@ -1,0 +1,5606 @@
+[
+  {
+    "id": "nl_back_001",
+    "name": "Blood Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 23,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_002",
+    "name": "Jade Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 73,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_003",
+    "name": "Glacier Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 3,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_004",
+    "name": "Dusk Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 49,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_005",
+    "name": "Ember Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 68,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_006",
+    "name": "Storm Tassel",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 12,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 30,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_007",
+    "name": "Viper Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 68,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_008",
+    "name": "Moon Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 11,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_009",
+    "name": "Dragon Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 69,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_010",
+    "name": "Stone Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 60,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_011",
+    "name": "Rift Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 36,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_012",
+    "name": "Storm Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 9,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_013",
+    "name": "Phoenix Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 32,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_014",
+    "name": "Tiger Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 46,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_015",
+    "name": "Rift Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 1,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_016",
+    "name": "Hollow Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 57,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_017",
+    "name": "Jade Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 75,
+    "effects": [
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.04,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_018",
+    "name": "Thunder Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 70,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_019",
+    "name": "Ash Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 58,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_020",
+    "name": "Storm Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 45,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_021",
+    "name": "Ash Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 4,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_022",
+    "name": "Tiger Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 45,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_023",
+    "name": "Dragon Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 30,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_024",
+    "name": "Storm Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 17,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_025",
+    "name": "Dusk Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 63,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_026",
+    "name": "Rift Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 56,
+    "effects": [
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.09,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_027",
+    "name": "Ruby Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 37,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_028",
+    "name": "Gale Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 63,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 30,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_029",
+    "name": "Silent Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 76,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_030",
+    "name": "Dusk Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 14,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_031",
+    "name": "Ruby Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 30,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_032",
+    "name": "Flame Banner",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 64,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_033",
+    "name": "Serpent Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 85,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_034",
+    "name": "Viper Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 69,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_035",
+    "name": "Silent Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 83,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_036",
+    "name": "Dusk Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 62,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_037",
+    "name": "Frost Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 13,
+    "effects": [
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.07,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_038",
+    "name": "Blood Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 1,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_039",
+    "name": "Rift Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 64,
+    "effects": [
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.07,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_040",
+    "name": "Viper Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 22,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_041",
+    "name": "Shadow Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 32,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_042",
+    "name": "Stone Tassel",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_043",
+    "name": "Moon Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 65,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_044",
+    "name": "Ash Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 29,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_045",
+    "name": "Night Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 14,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_046",
+    "name": "Tiger Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 45,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_047",
+    "name": "Glacier Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 16,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_048",
+    "name": "Glacier Tassel",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 67,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_049",
+    "name": "Rift Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 44,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_050",
+    "name": "Ruby Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 31,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_051",
+    "name": "Serpent Banner",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 33,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_052",
+    "name": "Iron Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 8,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_053",
+    "name": "Glacier Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 83,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_054",
+    "name": "Sun Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 6,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_055",
+    "name": "Glacier Wing",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 76,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_056",
+    "name": "Shadow Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 3,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_057",
+    "name": "Phoenix Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 35,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_058",
+    "name": "Azure Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 21,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_059",
+    "name": "Shadow Sash",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 63,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_060",
+    "name": "Serpent Shell",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 84,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_061",
+    "name": "Lotus Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 65,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_062",
+    "name": "Obsidian Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 14,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_063",
+    "name": "Serpent Tassel",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 35,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_064",
+    "name": "Moon Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 15,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_065",
+    "name": "Crimson Mantle",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 31,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_066",
+    "name": "Shadow Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 50,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_067",
+    "name": "Thunder Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 70,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_068",
+    "name": "Serpent Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 38,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_069",
+    "name": "Night Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 71,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_070",
+    "name": "Night Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 67,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_071",
+    "name": "Crimson Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 18,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 30,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_072",
+    "name": "Rift Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 80,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_073",
+    "name": "Frost Banner",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 19,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_074",
+    "name": "Flame Quiver",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 57,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_075",
+    "name": "Gale Scroll Case",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 7,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_076",
+    "name": "Lotus Cloak",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 18,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_077",
+    "name": "Frost Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 33,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_078",
+    "name": "Viper Banner",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 44,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_079",
+    "name": "Jade Tassel",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 35,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 20,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_080",
+    "name": "Gale Talisman",
+    "category": "back_item",
+    "tier": "common",
+    "min_level": 67,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_081",
+    "name": "Phoenix Scroll Case",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 61,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_082",
+    "name": "Sun Cloak",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 21,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_083",
+    "name": "Thunder Shell",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 43,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_084",
+    "name": "Glacier Quiver",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 21,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_085",
+    "name": "Moon Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 42,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_086",
+    "name": "Gale Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 85,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_087",
+    "name": "Lotus Scroll Case",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_088",
+    "name": "Sun Tassel",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 5,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_089",
+    "name": "Ash Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 74,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_090",
+    "name": "Flame Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 52,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_091",
+    "name": "Dragon Quiver",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 80,
+    "effects": [
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.08,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_092",
+    "name": "Night Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 9,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_093",
+    "name": "Flame Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 74,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 60,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_094",
+    "name": "Ember Quiver",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 79,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_095",
+    "name": "Flame Shell",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 16,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_096",
+    "name": "Shadow Shell",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 9,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_097",
+    "name": "Obsidian Tassel",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 62,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_098",
+    "name": "Moon Scroll Case",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 19,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_099",
+    "name": "Lotus Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 40,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_100",
+    "name": "Crimson Tassel",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_101",
+    "name": "Blood Banner",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 37,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_102",
+    "name": "Iron Banner",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 32,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_103",
+    "name": "Azure Talisman",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 48,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_104",
+    "name": "Ruby Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 31,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_105",
+    "name": "Phoenix Sash",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 62,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_106",
+    "name": "Frost Scroll Case",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 19,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_107",
+    "name": "Ember Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 10,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_108",
+    "name": "Storm Sash",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 42,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_109",
+    "name": "Thunder Quiver",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 29,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_110",
+    "name": "Serpent Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 77,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_111",
+    "name": "Silent Quiver",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 63,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_112",
+    "name": "Shadow Talisman",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 15,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_113",
+    "name": "Blood Cloak",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 41,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_114",
+    "name": "Ash Tassel",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 7,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_115",
+    "name": "Ruby Cloak",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 51,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_116",
+    "name": "Dragon Shell",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 3,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_117",
+    "name": "Viper Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 39,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_118",
+    "name": "Hollow Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 22,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_119",
+    "name": "Stone Shell",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 57,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 60,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_120",
+    "name": "Iron Cloak",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 46,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 60,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_121",
+    "name": "Dusk Banner",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 52,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_122",
+    "name": "Dragon Talisman",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 77,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_123",
+    "name": "Stone Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 69,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_124",
+    "name": "Tiger Mantle",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 62,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 70,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_125",
+    "name": "Phoenix Wing",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 8,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 50,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_126",
+    "name": "Obsidian Banner",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 65,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_127",
+    "name": "Crimson Talisman",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 2,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 2,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_128",
+    "name": "Blood Scroll Case",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 51,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_129",
+    "name": "Stone Scroll Case",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 33,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_130",
+    "name": "Thunder Sash",
+    "category": "back_item",
+    "tier": "rare",
+    "min_level": 27,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 40,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_131",
+    "name": "Thunder Scroll Case",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 42,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_132",
+    "name": "Ember Mantle",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 20,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_133",
+    "name": "Blood Wing",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 21,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.08,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_134",
+    "name": "Ash Sash",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 76,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_135",
+    "name": "Ash Wing",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 48,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_136",
+    "name": "Stone Banner",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 35,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_137",
+    "name": "Viper Tassel",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 32,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 120,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_138",
+    "name": "Tiger Banner",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 34,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_139",
+    "name": "Gale Wing",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 63,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 100,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_140",
+    "name": "Crimson Quiver",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 76,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_141",
+    "name": "Iron Quiver",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 33,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.09,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_142",
+    "name": "Crimson Sash",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 69,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_143",
+    "name": "Iron Shell",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 19,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_144",
+    "name": "Iron Wing",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 55,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 70,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.04,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_145",
+    "name": "Thunder Talisman",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 84,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_146",
+    "name": "Frost Wing",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 65,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_147",
+    "name": "Hollow Cloak",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 69,
+    "effects": [
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.06,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_148",
+    "name": "Hollow Sash",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 4,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 100,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_149",
+    "name": "Jade Quiver",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 21,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.09,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_150",
+    "name": "Storm Scroll Case",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 33,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_151",
+    "name": "Shadow Wing",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 51,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_152",
+    "name": "Obsidian Sash",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 24,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 120,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_153",
+    "name": "Stone Talisman",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 15,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 70,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_154",
+    "name": "Obsidian Shell",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 9,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 110,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_155",
+    "name": "Sun Sash",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 32,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 100,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_156",
+    "name": "Phoenix Talisman",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 80,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_157",
+    "name": "Iron Tassel",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 18,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 70,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 70,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_158",
+    "name": "Dragon Banner",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 39,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_159",
+    "name": "Moon Banner",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 3,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_160",
+    "name": "Night Talisman",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 82,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 80,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_161",
+    "name": "Ember Scroll Case",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 78,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.05,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_162",
+    "name": "Iron Scroll Case",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 70,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_163",
+    "name": "Gale Shell",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_164",
+    "name": "Dusk Mantle",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 70,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 90,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_165",
+    "name": "Phoenix Quiver",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 62,
+    "effects": [
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_166",
+    "name": "Thunder Tassel",
+    "category": "back_item",
+    "tier": "unique",
+    "min_level": 40,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 70,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_167",
+    "name": "Viper Talisman",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 59,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 110,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_168",
+    "name": "Lotus Banner",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 51,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.1,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_169",
+    "name": "Iron Sash",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 40,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_170",
+    "name": "Night Banner",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 76,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.04,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_171",
+    "name": "Lotus Sash",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_172",
+    "name": "Obsidian Scroll Case",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 120,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_173",
+    "name": "Storm Shell",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 40,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 160,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_174",
+    "name": "Viper Sash",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 78,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 110,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_175",
+    "name": "Silent Shell",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 20,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_176",
+    "name": "Sun Mantle",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 74,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_177",
+    "name": "Hollow Quiver",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 19,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 160,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 120,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_178",
+    "name": "Flame Tassel",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 82,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 140,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_179",
+    "name": "Obsidian Mantle",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 17,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 150,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.06,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_180",
+    "name": "Frost Sash",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 84,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.04,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_181",
+    "name": "Tiger Sash",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 43,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_182",
+    "name": "Hollow Scroll Case",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 58,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_183",
+    "name": "Azure Quiver",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 44,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 160,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.07,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_184",
+    "name": "Shadow Mantle",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 35,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 140,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_185",
+    "name": "Azure Sash",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 68,
+    "effects": [
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.08,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 4,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_186",
+    "name": "Ruby Quiver",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 23,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_187",
+    "name": "Thunder Mantle",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 51,
+    "effects": [
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 170,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_188",
+    "name": "Serpent Talisman",
+    "category": "back_item",
+    "tier": "legendary",
+    "min_level": 44,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "dodge",
+        "effect_name": "Dodge",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_189",
+    "name": "Silent Cloak",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 58,
+    "effects": [
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 160,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_190",
+    "name": "Lotus Shell",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 48,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 210,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_191",
+    "name": "Glacier Scroll Case",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 53,
+    "effects": [
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 210,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 240,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_192",
+    "name": "Azure Wing",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 32,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 210,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 5,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_193",
+    "name": "Dragon Tassel",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 39,
+    "effects": [
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 180,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "damage_raw",
+        "effect_name": "Damage",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 200,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_194",
+    "name": "Gale Quiver",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 2,
+    "effects": [
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "regen",
+        "effect_name": "Regen HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 0.06,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_195",
+    "name": "Phoenix Banner",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 55,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 210,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_196",
+    "name": "Ember Banner",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 24,
+    "effects": [
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 200,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_197",
+    "name": "Ash Talisman",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 65,
+    "effects": [
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "hp_raw",
+        "effect_name": "HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 230,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_198",
+    "name": "Sun Banner",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 21,
+    "effects": [
+      {
+        "id": "max_hp",
+        "effect_name": "Max HP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "purify",
+        "effect_name": "Purify",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "accuracy",
+        "effect_name": "Accuracy",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_199",
+    "name": "Rift Banner",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 72,
+    "effects": [
+      {
+        "id": "atk",
+        "effect_name": "ATK",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "crit",
+        "effect_name": "Critical",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 9,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "agility",
+        "effect_name": "Agility",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 6,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  },
+  {
+    "id": "nl_back_200",
+    "name": "Blood Quiver",
+    "category": "back_item",
+    "tier": "mythic",
+    "min_level": 64,
+    "effects": [
+      {
+        "id": "max_cp",
+        "effect_name": "Max CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "def",
+        "effect_name": "DEF",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      },
+      {
+        "id": "cp_raw",
+        "effect_name": "CP",
+        "type": "Buff",
+        "target": "self",
+        "kind": "stat",
+        "calc_type": "raw",
+        "amount": 180,
+        "chance": 100,
+        "duration": 0,
+        "passive": true
+      }
+    ]
+  }
+]

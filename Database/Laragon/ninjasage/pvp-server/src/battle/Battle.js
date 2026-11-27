@@ -4,6 +4,7 @@ const { v4: uuidv4 } = require('uuid');
 const config    = require('../config');
 const StatsCalc = require('./StatsCalc');
 const TrophyCalc = require('./TrophyCalc');
+const NLE = require('./NinjaLegacyEffects');
 const SkillData = require('../SkillData');
 const { buildCharacterInfoPayload } = require('../characterInfo');
 const db        = require('../db');
@@ -14,11 +15,11 @@ const TURN_DURATION_MS = config.turnDuration * 1000;
 // NOTE: 'restriction' is intentionally NOT here — it only blocks skills, not weapon/charge.
 // NOTE: 'lock' is handled dynamically in _hasSkipEffect (conditional on HP%).
 const SKIP_TURN_EFFECTS = new Set([
-  'stun', 'sleep', 'frozen', 'paralysis', 'petrify', 'prison',
+  'stun', 'sleep', 'frozen', 'paralysis', 'petrify', 'prison', 'nl_freeze',
 ]);
 
 // Effects that block skill usage (weapon and charge still allowed)
-const SKILL_BLOCK_EFFECTS = new Set(['restriction', 'meridian_seal']);
+const SKILL_BLOCK_EFFECTS = new Set(['restriction', 'meridian_seal', 'nl_silence']);
 
 // Effects that block charge usage (skill and weapon still allowed)
 // Note: meridian_seal blocks both skills AND charge (weapon only)
@@ -92,10 +93,12 @@ class Battle {
     this.enemy = this._buildParticipant(enemy.socket, enemy.character);
 
     // Determine who goes first: highest agility; equal agility -> random
-    if (this.host.stats.agility === this.enemy.stats.agility) {
+    const hostAgi  = NLE.effectiveAgility(this.host);
+    const enemyAgi = NLE.effectiveAgility(this.enemy);
+    if (hostAgi === enemyAgi) {
       this._activeParticipant = Math.random() < 0.5 ? this.host : this.enemy;
     } else {
-      this._activeParticipant = this.host.stats.agility > this.enemy.stats.agility
+      this._activeParticipant = hostAgi > enemyAgi
         ? this.host
         : this.enemy;
     }
@@ -471,6 +474,11 @@ class Battle {
       }
     }
 
+    // Efek weapon Ninja Legacy (hanya jika kena dan defender masih hidup)
+    if (!dodged && damage > 0 && defender.stats.hp > 0) {
+      this._applyEffectList(NLE.weaponEffectsFor(attacker.character), attacker, defender, dodged);
+    }
+
     // Build damage number overlay shown when the weapon animation hits
     const dmgOverlays = (!dodged && damage > 0)
       ? [{ id: defender.character.id, icon: 'd', txt: String(damage), color: crit ? 16776960 : 16711680 }]
@@ -512,7 +520,8 @@ class Battle {
     this._stopTurnTimer();
 
     // restriction / meridian_seal: cannot use Ninjutsu this turn
-    if (SKILL_BLOCK_EFFECTS.has('restriction') && this._hasActiveEffect(attacker, 'restriction')) {
+    if ((SKILL_BLOCK_EFFECTS.has('restriction') && this._hasActiveEffect(attacker, 'restriction'))
+        || this._hasActiveEffect(attacker, 'nl_silence')) {
       attacker.socket.emit('Battle.action.skill', {
         id: attacker.character.id, error: 'Skills sealed by restriction',
       });
@@ -567,7 +576,7 @@ class Battle {
 
     // Deduct CP and set real cooldown from skill data
     attacker.stats.cp = Math.max(0, attacker.stats.cp - cpCost);
-    attacker.cooldowns[skillId] = StatsCalc.getSkillCooldown(skillId);
+    attacker.cooldowns[skillId] = NLE.applyHaste(attacker, StatsCalc.getSkillCooldown(skillId));
 
     const defender = this._getOpponent(attacker);
 
@@ -814,7 +823,14 @@ class Battle {
    * @returns {Array<{recipientId, buffType, effectName}>}
    */
   _applySkillEffects(skillId, attacker, defender, dodged) {
-    const effects  = SkillData.getSkillEffects(skillId);
+    return this._applyEffectList(SkillData.getSkillEffects(skillId), attacker, defender, dodged);
+  }
+
+  /**
+   * Terapkan daftar efek (format sama dengan efek skill) ke attacker/defender.
+   * Dipakai untuk efek skill dan efek weapon Ninja Legacy.
+   */
+  _applyEffectList(effects, attacker, defender, dodged) {
     const overlays = [];
 
     for (const eff of effects) {
@@ -899,6 +915,18 @@ class Battle {
           amount = Math.floor(eff.amount);
         }
         recipient.stats.hp = Math.min(recipient.stats.maxHp, recipient.stats.hp + amount);
+        break;
+      }
+
+      case 'nl_burst': {
+        const dmg = Math.floor(recipient.stats.maxHp * eff.amount / 100);
+        recipient.stats.hp = Math.max(0, recipient.stats.hp - dmg);
+        break;
+      }
+
+      case 'nl_heal_cp': {
+        const add = Math.floor(recipient.stats.maxCp * eff.amount / 100);
+        recipient.stats.cp = Math.min(recipient.stats.maxCp, recipient.stats.cp + add);
         break;
       }
 
