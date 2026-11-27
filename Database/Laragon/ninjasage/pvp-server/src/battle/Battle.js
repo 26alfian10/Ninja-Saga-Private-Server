@@ -483,6 +483,16 @@ class Battle {
       }
     }
 
+    // Regen dasar saat serangan weapon kena: attacker pulih 5% max HP
+    // (diblokir oleh internal_injury dan hanyaoni, sama seperti heal lain)
+    if (!dodged && damage > 0 && attacker.stats.hp > 0) {
+      const blocked = this._hasActiveEffect(attacker, 'internal_injury') || this._hasActiveEffect(attacker, 'hanyaoni');
+      if (!blocked) {
+        const heal = Math.floor(attacker.stats.maxHp * NLE.WEAPON_HIT_HEAL_PCT / 100);
+        attacker.stats.hp = Math.min(attacker.stats.maxHp, attacker.stats.hp + heal);
+      }
+    }
+
     // Efek weapon Ninja Legacy (hanya jika kena dan defender masih hidup)
     if (!dodged && damage > 0 && defender.stats.hp > 0) {
       this._applyEffectList(NLE.weaponEffectsFor(attacker.character), attacker, defender, dodged);

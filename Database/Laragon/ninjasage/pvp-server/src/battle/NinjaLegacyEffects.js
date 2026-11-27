@@ -10,6 +10,9 @@
 
 const NL = require('../data/ninjaLegacyItems');
 
+// Regen dasar saat serangan weapon kena (persen max HP attacker)
+const WEAPON_HIT_HEAL_PCT = 5;
+
 const ENGINE_NAME = {
   stun: 'stun', sleep: 'sleep', chaos: 'chaos', burn: 'burn',
   disperse: 'disperse', purify: 'purify',
@@ -72,4 +75,4 @@ function effectiveAgility(participant) {
   return Math.max(0, base + up - slow);
 }
 
-module.exports = { toEngineEffect, weaponEffectsFor, applyHaste, effectiveAgility, ENGINE_NAME };
+module.exports = { toEngineEffect, weaponEffectsFor, applyHaste, effectiveAgility, ENGINE_NAME, WEAPON_HIT_HEAL_PCT };
